@@ -16,9 +16,9 @@ A voice-messaging application with end-to-end encrypted messages, servers, voice
 
 | Platform | Download |
 |----------|----------|
-| Windows | [Harmony-1.0.0-setup.exe](../../releases/download/v1.0.1/Harmony-1.0.1-setup.exe) |
-| macOS (Universal) | [Harmony-1.0.0.dmg](../../releases/download/v1.0.1/Harmony-1.0.1.dmg) |
-| Linux | [Harmony-1.0.0.AppImage](../../releases/download/v1.0.1/Harmony-1.0.1.AppImage) |
+| Windows | [Harmony-1.0.1-setup.exe](../../releases/download/v1.0.1/Harmony-1.0.1-setup.exe) |
+| macOS (Universal) | [Harmony-1.0.1.dmg](../../releases/download/v1.0.1/Harmony-1.0.1.dmg) |
+| Linux | [Harmony-1.0.1.AppImage](../../releases/download/v1.0.1/Harmony-1.0.1.AppImage) |
 
 Or find all releases on the [Releases page](../../releases).
 
