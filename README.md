@@ -16,16 +16,16 @@ A voice-messaging application with end-to-end encrypted messages, servers, voice
 
 | Platform | Download |
 |----------|----------|
-| Windows | [Harmony-1.0.0-setup.exe](../../releases/download/v1.0.0/Harmony-1.0.0-setup.exe) |
-| macOS (Universal) | [Harmony-1.0.0.dmg](../../releases/download/v1.0.0/Harmony-1.0.0.dmg) |
-| Linux | [Harmony-1.0.0.AppImage](../../releases/download/v1.0.0/Harmony-1.0.0.AppImage) |
+| Windows | [Harmony-1.0.0-setup.exe](../../releases/download/v1.0.1/Harmony-1.0.1-setup.exe) |
+| macOS (Universal) | [Harmony-1.0.0.dmg](../../releases/download/v1.0.1/Harmony-1.0.1.dmg) |
+| Linux | [Harmony-1.0.0.AppImage](../../releases/download/v1.0.1/Harmony-1.0.1.AppImage) |
 
 Or find all releases on the [Releases page](../../releases).
 
 ## Installation
 
 **Windows**
-Run the installer (`Harmony-1.0.0-setup.exe`) and follow the prompts. A desktop shortcut will be created automatically.
+Run the installer (`Harmony-1.0.1-setup.exe`) and follow the prompts. A desktop shortcut will be created automatically.
 
 **macOS**
 Open the DMG, drag Harmony to Applications. On first launch macOS may show a security warning — right-click the app and choose **Open**, then confirm.
@@ -33,11 +33,15 @@ Open the DMG, drag Harmony to Applications. On first launch macOS may show a sec
 **Linux**
 Make the AppImage executable and run it:
 ```bash
-chmod +x Harmony-1.0.0.AppImage
-./Harmony-1.0.0.AppImage
+chmod +x Harmony-1.0.1.AppImage
+./Harmony-1.0.1.AppImage
 ```
 
 ## Releases
+
+### v1.0.1
+- Fixed a bug concerning relative file paths for images
+- Hyperlinks now open in default browser
 
 ### v1.0.0
 Initial release.
